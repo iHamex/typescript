@@ -1,0 +1,194 @@
+site_name: TypeScript Mastery
+site_url: https://iHamex.github.io/typescript/
+
+# Documentation directory
+docs_dir: docs
+
+# Repository
+repo_name: typescript-mastery
+
+# Theme Settings
+theme:
+  language: en
+  name: material
+  logo: media/logo.svg
+  palette:
+    - scheme: default
+      primary: 'white'
+      accent: 'blue'
+  icon:
+    admonition:
+      ts57: octicons/rocket-16
+      note: octicons/tag-16
+      abstract: octicons/checklist-16
+      info: octicons/info-16
+      tip: octicons/squirrel-16
+      success: octicons/check-16
+      question: octicons/question-16
+      warning: octicons/alert-16
+      failure: octicons/x-circle-16
+      danger: octicons/zap-16
+      bug: octicons/bug-16
+      example: octicons/beaker-16
+      quote: octicons/quote-16
+  features:
+    - navigation.path
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.code.select
+    - search.suggest
+    - search.highlight
+    - search.share
+    - toc.follow
+    - content.code.mermaid
+
+
+# CSS Settings
+extra_css:
+  - media/custom.css
+
+
+# JS Settings
+extra_javascript:
+  - media/custom.js
+
+
+# Extra Settings
+extra:
+  generator: false
+
+
+# Extensions
+markdown_extensions:
+  - pymdownx.highlight:
+      linenums: true
+      linenums_style: pymdownx-inline
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+  - sane_lists
+
+# Plugins
+plugins:
+  - search
+
+# Navigation Structure
+nav:
+  - Home: index.md
+
+  # Getting Started
+  - Getting Started:
+    - Setup & Installation: getting-started/setup-installation.md
+    - Hello TypeScript: getting-started/hello-typescript.md
+    - Running TypeScript: getting-started/running-typescript.md
+    - Project Configuration: getting-started/project-configuration.md
+    - Basic Types: getting-started/basic-types.md
+    - Functions: getting-started/functions.md
+    - Objects & Interfaces: getting-started/objects-interfaces.md
+    - Classes: getting-started/classes.md
+    - Modules: getting-started/modules.md
+
+  # Architecture
+  - Architecture:
+    - Advanced Types: architecture/advanced-types.md
+    - Generics: architecture/generics.md
+    - Decorators: architecture/decorators.md
+    - Type Guards: architecture/type-guards.md
+    - Utility Types: architecture/utility-types.md
+
+  # The Basics
+  - The Basics:
+    - Async Programming: basics/async-programming.md
+    - Error Handling: basics/error-handling.md
+    - Working with JSON: basics/working-with-json.md
+    - File System: basics/file-system.md
+    - Environment & Config: basics/environment-config.md
+    - Logging: basics/logging.md
+    - Date & Time: basics/date-time.md
+    - Collections: basics/collections.md
+    - Regular Expressions: basics/regular-expressions.md
+    - Debugging: basics/debugging.md
+
+  # Advanced Topics
+  - Advanced Topics:
+    - Advanced Generics: advanced/advanced-generics.md
+    - Type Inference: advanced/type-inference.md
+    - Branded Types: advanced/branded-types.md
+    - Builder Pattern: advanced/builder-pattern.md
+    - Dependency Injection: advanced/dependency-injection.md
+    - Event Emitters: advanced/event-emitters.md
+    - Streams: advanced/streams.md
+    - Workers: advanced/workers.md
+    - Performance: advanced/performance.md
+    - Metaprogramming: advanced/metaprogramming.md
+
+  # Testing
+  - Testing:
+    - Testing Introduction: testing/testing-introduction.md
+    - Vitest: testing/vitest.md
+    - Jest: testing/jest.md
+    - Integration Testing: testing/integration-testing.md
+    - E2E Testing: testing/e2e-testing.md
+    - TDD Approach: testing/tdd-approach.md
+
+  # Frontend
+  - Frontend:
+    - React Fundamentals: frontend/react-fundamentals.md
+    - React Advanced: frontend/react-advanced.md
+    - React with TypeScript: frontend/react-typescript.md
+    - Vue Fundamentals: frontend/vue-fundamentals.md
+    - Vue with TypeScript: frontend/vue-typescript.md
+    - State Management: frontend/state-management.md
+
+  # Backend
+  - Backend:
+    - Node.js Fundamentals: backend/nodejs-fundamentals.md
+    - Express Basics: backend/express-basics.md
+    - Express Advanced: backend/express-advanced.md
+    - NestJS Introduction: backend/nestjs-introduction.md
+    - NestJS Advanced: backend/nestjs-advanced.md
+    - Database & ORM: backend/database-orm.md
+    - REST APIs: backend/rest-apis.md
+    - GraphQL: backend/graphql.md
+    - Authentication: backend/authentication.md
+    - WebSockets: backend/websockets.md
+
+  # Production
+  - Production:
+    - Build Tooling: production/build-tooling.md
+    - Deployment: production/deployment.md
+    - Monitoring: production/monitoring.md
+    - Performance Optimization: production/performance-optimization.md
+    - Security: production/security.md
+    - CI/CD: production/ci-cd.md
+
+# Copyright Text
+copyright: © 2026. Hamed Okhovvat
